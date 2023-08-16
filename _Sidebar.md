@@ -3,4 +3,4 @@
 ### Arquitectura del Sistema
 ### Documentación para Usuarios
 ### Seguimientos y Control
-* #### [Canvas](Canvas)
+#### [Canvas](Canvas)
