@@ -1,1 +1,7 @@
-Welcome to the git_flow_practice wiki!
+# Recetario - Grupo 13
+
+* Visión del Proyecto
+* Requerimientos
+* Arquitectura del sistema
+* Documentación para Usuarios
+* Seguimiento y Control
