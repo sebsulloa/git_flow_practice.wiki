@@ -1,11 +1,13 @@
 # [Home](Home)
-### Visión del Proyecto
+## Visión del Proyecto
 ***
-### Requerimientos
+## Requerimientos
+### Sprint 1
+### Sprint 2
 ***
-### Arquitectura del Sistema
+## Arquitectura del Sistema
 ***
-### Documentación para Usuarios
+## Documentación para Usuarios
 ***
-### Seguimientos y Control
+## Seguimientos y Control
 * #### [Canvas](Canvas)
