@@ -1,4 +1,4 @@
-#[Página Principal](Home)
+# [Página Principal](Home)
 ### Visión del Proyecto
 ### Requerimientos
 ### Arquitectura del Sistema
